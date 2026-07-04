@@ -7,7 +7,7 @@
     "css": "",
     "author": "tomik",
     "version": "1.0.0",
-    "homePage": "https://github.com/tomik/css-default-scoped",
+    "homePage": "https://github.com/Hibanan/css-default-scoped",
     "hooks": {
         "activate": "init"
     }
