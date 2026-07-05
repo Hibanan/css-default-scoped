@@ -9,8 +9,8 @@ SillyTavern's character CSS system shows a popup asking whether CSS should apply
 ## Features
 
 - **Sets the default** to "Scoped (Creator's Notes only)" for every character that hasn't explicitly chosen.
-- **User setting toggle** in Extensions Settings to enable/disable the behavior.
 - **Safe for existing characters** — never overrides an explicit preference.
+- **No configuration needed** — just install and enable in the Extensions panel.
 
 ## Installation
 
@@ -27,12 +27,6 @@ SillyTavern's character CSS system shows a popup asking whether CSS should apply
 2. Restart SillyTavern.
 3. Enable the extension in the extension panel.
 
-## Usage
-
-1. Go to **User Settings → Extensions Settings** (the extensions settings column).
-2. Find the **Default CSS Behavior** section.
-3. Toggle **Default character CSS to Creator's Notes only** on or off.
-4. On = new characters default to scoped. Off = stock behavior (popup as normal).
 
 ## Technical Details
 
